@@ -3,3 +3,5 @@ context/
 .venv/
 artifacts/
 src/cogload_ml.egg-info/
+__pycache__/
+*.py[cod]
