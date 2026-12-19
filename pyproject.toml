@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools >= 64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cogload-ml"
+version = "0.1.0"
+requires-python = ">= 3.12"
+
+dependencies = [
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "pyarrow",
+    "pyyaml"
+]
+
+authors = [{name = "DALIN Pablo", email = "pablo.dalin@gmail.com"}]
+
+description = "We'll see!"
+
+readme = "README.md"
+
+[project.optional-dependencies]
+
+dev = ["pytest", 
+    "ruff"]
+    
+[tool.setuptools.packages.find]
+
+where = ["src"]
+
+[tool.ruff]
+
+line-length = 88
+
+[tool.pytest.ini_options]
+
+testpaths = ["tests"]
+
+

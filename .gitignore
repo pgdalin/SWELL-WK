@@ -1,0 +1,5 @@
+data/
+context/
+.venv/
+artifacts/
+src/cogload_ml.egg-info/
