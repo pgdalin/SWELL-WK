@@ -5,3 +5,6 @@ artifacts/
 src/cogload_ml.egg-info/
 __pycache__/
 *.py[cod]
+tests/
+.pytest_cache/
+.ruff_cache/
